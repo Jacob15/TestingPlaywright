@@ -1,0 +1,27 @@
+{
+  "name": "playwright",
+  "version": "1.0.0",
+  "main": "playwright.config.js",
+  "directories": {
+    "test": "tests"
+  },
+  "scripts": {
+    "regression": "npx playwright test",
+    "apiTests": "npx playwright test --grep @api",
+    "cucumberTests": "npx cucumber-js --exit"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "devDependencies": {
+    "@azure/identity": "^4.13.1",
+    "@azure/playwright": "^1.1.6",
+    "@cucumber/cucumber": "^12.9.0",
+    "@playwright/test": "^1.66.0",
+    "@types/node": "^26.6.12"
+  },
+  "dependencies": {
+    "exceljs": "^4.4.0"
+  }
+}
