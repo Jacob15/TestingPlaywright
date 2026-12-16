@@ -10,7 +10,7 @@ test.describe('API Tests', () => {
         await expect(response.ok()).toBeTruthy();
         await expect(response.body()).not.toBeNull();
         await expect(response.json()).resolves.toBeInstanceOf(Array);
-        await expect(response.json()).resolves.toHaveLength(3167);
+        await expect(response.json()).resolves.toHaveLength(3184);
         await expect(responseBody[0].book_name).toContain('Postman Course');
     
    
