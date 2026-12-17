@@ -46,4 +46,29 @@ test.describe('API Tests', () => {
         expect(response.status()).toBe(200);
         await expect(responseBody).toHaveProperty('Msg', 'Book is successfully deleted');
     })
-    }); 
+    test('@apiPUT Update a book', async ({request}) => {
+        const payload = {
+            "name": "Learn Playwright Automation",
+            "isbn": "bcd",
+            "aisle": "227",
+            "author": "John foe"
+        };
+
+        const response = await request.put(
+            'http://216.10.245.166/Library/UpdateBook.php',
+            {
+                data: payload,
+                headers: {
+                    'Content-Type': 'application/json'
+                }
+            }
+        );
+
+        const responseBody = await response.json();
+        expect(response.status()).toBe(200);
+        await expect(responseBody).toHaveProperty(
+            'Msg',
+            'Book is successfully updated'
+        );
+    });
+    });
